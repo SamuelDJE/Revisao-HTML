@@ -1,0 +1,38 @@
+.login-form{
+    background: rgb(68, 68, 146);
+    padding: 4rem;
+    border-radius: 1rem;
+    width: 17rem;
+    font-family: cursive;
+    font-size: 1.5rem;
+}
+.input-group{
+    margin-bottom: 2rem;/*da um efeito de espaçamento entre os grupos de inputs*/
+    display: flex;
+    flex-direction:column;/*alinha as caixas em coluna*/
+}
+.input-group label{
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    color: rgb(243, 245, 245);
+}
+.input-group input{
+    padding: 0.5rem;
+    border: 0.3rem solid black ;
+    border-radius: 0.5rem;
+}
+.login-form button{
+    width: 100%;
+    padding: 0.5rem;
+    background: rgb(115, 191, 249);
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    cursor:pointer;
+}
+.login-form button:hover{
+    background: rgb(129, 129, 146);
+    color: rgb(243, 245, 245);
+    transform: scaleX(1);
+    transform: translateY(0.2rem);
+}
